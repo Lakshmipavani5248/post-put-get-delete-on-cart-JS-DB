@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cart CRUD Assignment</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Cart CRUD Operations (JSON + JavaScript)</h2>
+
+    <div class="input-group">
+        <input type="number" id="id" placeholder="ID">
+        <input type="text" id="name" placeholder="Product Name">
+        <input type="number" id="price" placeholder="Price">
+        <input type="number" id="qty" placeholder="Quantity">
+    </div>
+
+    <div class="btn-group">
+        <button onclick="addItem()">POST (Add)</button>
+        <button onclick="getItems()">GET (Show)</button>
+        <button onclick="updateItem()">PUT (Update)</button>
+        <button onclick="deleteItem()">DELETE (Remove)</button>
+    </div>
+
+    <table id="cartTable">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Price</th>
+                <th>Qty</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
